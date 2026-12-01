@@ -1,0 +1,9 @@
+/build/
+/.plans/
+/tests/
+/TASKS.md
+/report/*.aux
+/report/*.log
+/report/*.lol
+/report/*.out
+/report/*.toc

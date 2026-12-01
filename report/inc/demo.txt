@@ -1,0 +1,69 @@
+> create 10
+Ok: 1691782
+> create 20
+Ok: 1691783
+> create 30
+Ok: 1691784
+> create 40
+Ok: 1691785
+> remove 10
+Error: Replacement is unavailable
+> ping 10
+Ok: 1
+> ping 20
+Ok: 1
+> ping 30
+Ok: 1
+> create 10
+Error: Already exists
+> ping 99
+Error: Not found
+> exec 10
+abracadabra
+abra
+Ok:10:0;7
+> exec 20
+aaaa
+aa
+Ok:20:0;1;2
+> exec 20
+abcd
+z
+Ok:20: -1
+> exec 10 [long input]
+Ok:10:99999998
+> exec 40 [long input]
+Ok:40:65535
+> exec 40 [long input]
+Ok:40:1
+> remove 30
+Ok
+> ping 40
+Ok: 1
+> create 50
+Ok: 1691880
+> exec 50
+abc
+b
+> exec 40
+abc
+c
+Ok:40:2
+Error:50: Node is unavailable
+> ping 20
+Ok: 0
+> ping 50
+Ok: 0
+> ping 10
+Ok: 1
+> remove 40
+Ok
+> ping 10
+Ok: 1
+> remove 10
+Ok
+> ping 10
+Error: Not found
+> ping 50
+Ok: 1
+PASS
