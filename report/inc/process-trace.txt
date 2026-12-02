@@ -1,0 +1,13 @@
+1688820 execve("./build/manager", ["./build/manager"], 0x7ffc98331b50 /* 18 vars */) = 0
+1688820 clone3({flags=CLONE_VM|CLONE_VFORK|CLONE_CLEAR_SIGHAND, exit_signal=SIGCHLD, stack=0x7c89e39b3000, stack_size=0x9000}, 88 <unfinished ...>
+1688821 execve("./build/worker", ["./build/worker", "1688820"], 0x6110c84fd2a0 /* 19 vars */ <unfinished ...>
+1688820 <... clone3 resumed>)           = 1688821
+1688821 <... execve resumed>)           = 0
+1688821 connect(3, {sa_family=AF_INET, sin_port=htons(5672), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Operation now in progress)
+1688820 connect(3, {sa_family=AF_INET, sin_port=htons(5672), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Operation now in progress)
+1688820 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7c89e2fff990, parent_tid=0x7c89e2fff990, exit_signal=0, stack=0x7c89e27ff000, stack_size=0x7fff80, tls=0x7c89e2fff6c0} => {parent_tid=[1688822]}, 88) = 1688822
+1688822 connect(4, {sa_family=AF_INET, sin_port=htons(5672), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Operation now in progress)
+1688820 wait4(1688821,  <unfinished ...>
+1688821 +++ killed by SIGKILL +++
+1688820 <... wait4 resumed>NULL, 0, NULL) = 1688821
+1688820 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_KILLED, si_pid=1688821, si_uid=1000, si_status=SIGKILL, si_utime=0, si_stime=1 /* 0.01 s */} ---
