@@ -39,7 +39,7 @@ strace -f -qq -e trace=connect,execve,clone,clone3,wait4 ./build/manager
 \section{Выводы}
 Очереди RabbitMQ связали процессы в дерево с маршрутизацией через промежуточные узлы. В эксперименте отказ одной ветки сохранил доступ к корню и соседней ветке. КМП нашёл перекрывающиеся совпадения и совпадение на стыке сообщений.
 \appendixsection{А}{Журнал проверки}
-Длинные входные строки в журнале обозначены как \texttt{[long input]}. Их генерация приведена в \texttt{tests/check.py}.
+Длинные входные строки в журнале обозначены как \texttt{[long input]}.
 \inputterminal{inc/demo.txt}
 \appendixsection{Б}{Реализация поиска}
 \inputcode[fontsize=\footnotesize]{../src/kmp.c}
