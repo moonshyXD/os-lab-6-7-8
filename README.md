@@ -7,10 +7,20 @@
 ```sh
 sudo apt install build-essential librabbitmq-dev rabbitmq-server
 sudo service rabbitmq-server start
+cd /mnt/c/Projects/os-labs/lab6_7_8
 make run
 ```
 
 Используется локальный RabbitMQ на 127.0.0.1:5672, виртуальный хост / и стандартная локальная учётная запись guest. Запускайте программу из папки лабораторной.
+
+Для запуска под трассировщиком установите `strace` и выполните:
+
+```sh
+sudo apt install strace
+make strace
+```
+
+После завершения программы откройте трассу командой `less build/trace.txt`. При каждом запуске `make strace` файл записывается заново.
 
 ## Пример для защиты
 
